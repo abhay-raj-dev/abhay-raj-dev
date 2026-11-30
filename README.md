@@ -44,8 +44,6 @@ I'm a software engineer passionate about building modern web applications, intel
 <div align="center">
   <img width="49%" src="https://github-stats-extended.vercel.app/api?username=abhay-raj-dev&show_icons=true&theme=transparent&hide_border=true&title_color=00E5A8&text_color=ffffff&icon_color=00E5A8" alt="GitHub Stats" />
   <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=abhay-raj-dev&layout=compact&theme=transparent&hide_border=true&title_color=00E5A8&text_color=ffffff" alt="Top Languages" />
-  <br/>
-  <img width="70%" src="https://streak-stats.demolab.com?user=abhay-raj-dev&theme=transparent&hide_border=true&stroke=00E5A8&ring=00E5A8&fire=00E5A8&currStreakLabel=00E5A8" alt="GitHub Streak" />
 </div>
 
 ---
