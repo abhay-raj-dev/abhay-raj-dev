@@ -40,14 +40,6 @@ I'm a software engineer passionate about building modern web applications, intel
 
 ---
 
-### 📊 GitHub Analytics
-<div align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=abhay-raj-dev&show_icons=true&theme=transparent&hide_border=true&title_color=00E5A8&text_color=ffffff&icon_color=00E5A8" alt="GitHub Stats" />
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=abhay-raj-dev&layout=compact&theme=transparent&hide_border=true&title_color=00E5A8&text_color=ffffff" alt="Top Languages" />
-</div>
-
----
-
 ### 📬 Connect With Me
 <div align="center">
   <a href="https://github.com/abhay-raj-dev">
